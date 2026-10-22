@@ -248,7 +248,7 @@ The following actions were identified during the meeting or derived from the agr
 
 | ID | Action Item | Responsible | Status |
 |---|---|---|---|
-| A-01 | Contact Tony to obtain the previous project's repository, documentation, and handover notes. | Nelson / Project Team | Pending |
+| A-01 | Contact Tony to obtain the previous project's repository, documentation, and handover notes. | Nelson / Project Team | Done |
 | A-02 | Review the existing database, API, and administration portal. | Development Team | Pending |
 | A-03 | Identify existing functionality, limitations, and incomplete features. | Development Team | Pending |
 | A-04 | Review the database structure and identify additional tables required. | Development Team | Pending |
